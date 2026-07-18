@@ -19,27 +19,27 @@ let timer;
 let gameOver = false;
 
 const members = [
-    {name:"吕政熙", img:"images/1.jpg"},
-    {name:"杨云皓", img:"images/2.jpg"},
-    {name:"侯王子", img:"images/3.jpg"},
-    {name:"刘禹辰", img:"images/4.jpg"},
-    {name:"余政霖", img:"images/5.jpg"},
-    {name:"高铭阳", img:"images/6.jpg"},
-    {name:"任玄哲", img:"images/7.jpg"},
-    {name:"智恩涵", img:"images/8.jpg"},
-    {name:"沈子航", img:"images/9.jpg"},
-    {name:"杨林好", img:"images/10.jpg"},
-    {name:"朱映宸", img:"images/11.jpg"},
-    {name:"张誉言", img:"images/12.jpg"},
-    {name:"胡阿米", img:"images/13.jpg"},
-    {name:"魏新航", img:"images/14.jpg"},
-    {name:"佟弋", img:"images/15.jpg"},
-    {name:"赵俊羽", img:"images/16.jpg"},
-    {name:"刘瀚辰", img:"images/17.jpg"},
-    {name:"陈燊", img:"images/18.jpg"},
-    {name:"越艺晨", img:"images/19.jpg"},
-    {name:"皮子渝", img:"images/20.jpg"},
-    {name:"陈璟翊", img:"images/21.jpg"}
+    {name:"吕政熙", img:"1.jpg"},
+    {name:"杨云皓", img:"2.jpg"},
+    {name:"侯王子", img:"3.jpg"},
+    {name:"刘禹辰", img:"4.jpg"},
+    {name:"余政霖", img:"5.jpg"},
+    {name:"高铭阳", img:"6.jpg"},
+    {name:"任玄哲", img:"7.jpg"},
+    {name:"智恩涵", img:"8.jpg"},
+    {name:"沈子航", img:"9.jpg"},
+    {name:"杨林好", img:"10.jpg"},
+    {name:"朱映宸", img:"11.jpg"},
+    {name:"张誉言", img:"12.jpg"},
+    {name:"胡阿米", img:"13.jpg"},
+    {name:"魏新航", img:"14.jpg"},
+    {name:"佟弋", img:"15.jpg"},
+    {name:"赵俊羽", img:"16.jpg"},
+    {name:"刘瀚辰", img:"17.jpg"},
+    {name:"陈燊", img:"18.jpg"},
+    {name:"越艺晨", img:"19.jpg"},
+    {name:"皮子渝", img:"20.jpg"},
+    {name:"陈璟翊", img:"21.jpg"}
 ];
 
 function newQuestion() {
